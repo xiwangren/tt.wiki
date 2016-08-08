@@ -4,15 +4,15 @@ gollum 是github的使用的一个基于markdown的 wiki系统的构造工具，
 
 Gollum 的截图如下
 
-Gollum
-Gollum
-基本的环境
-在安装之前，我已经安装了了mac 下的包管理工具 homebrew 及 ruby 运行环境。我当前的工作环境如下:
+`Gollum`
+`Gollum`
+`基本的环境`
+`在安装之前，我已经安装了了mac 下的包管理工具 homebrew 及 ruby 运行环境。我当前的工作环境如下:`
 
-MacBook Pro 10.10.1
-Homebrew 0.9.5
-ruby 2.0.0p481 (2014-05-08 revision 45883) [universal.x86_64-darwin14]
-安装 gollum
+`MacBook Pro 10.10.1`
+`Homebrew 0.9.5`
+`ruby 2.0.0p481 (2014-05-08 revision 45883) [universal.x86_64-darwin14]`
+`安装 gollum`
 这里我使用官方推荐的安装方式:
 
 The best way to install Gollum is with RubyGems:
@@ -42,13 +42,13 @@ git init
 gollum
 这是命令行会显示如下：
 
-[2015-01-23 13:43:12] INFO  WEBrick 1.3.1
-[2015-01-23 13:43:12] INFO  ruby 2.0.0 (2014-05-08) [universal.x86_64-darwin14]
-== Sinatra/1.4.5 has taken the stage on 4567 for development with backup from WEBrick
-[2015-01-23 13:43:12] INFO  WEBrick::HTTPServer#start: pid=95946 port=4567
-localhost - - [23/Jan/2015:13:43:14 CST] "GET / HTTP/1.1" 302 0
-- -> /
-打开你最爱的浏览器，输入localhost:4567，奇迹就出现了！
+1. [2015-01-23 13:43:12] INFO  WEBrick 1.3.1
+1. [2015-01-23 13:43:12] INFO  ruby 2.0.0 (2014-05-08) [universal.x86_64-darwin14]
+1. == Sinatra/1.4.5 has taken the stage on 4567 for development with backup from WEBrick
+1. [2015-01-23 13:43:12] INFO  WEBrick::HTTPServer#start: pid=95946 port=4567
+1. localhost - - [23/Jan/2015:13:43:14 CST] "GET / HTTP/1.1" 302 0
+1. - -> /
+1. 打开你最爱的浏览器，输入localhost:4567，奇迹就出现了！
 
 github的wiki在本地进行编辑
 开通Wiki
